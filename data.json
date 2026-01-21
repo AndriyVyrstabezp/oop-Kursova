@@ -1,0 +1,222 @@
+{
+  "employees": [
+    {
+      "name": "Богдан",
+      "surname": "Млинів",
+      "age": 36,
+      "sector": "Зварювальний цех",
+      "position": "Інженер-зварник",
+      "level": "середній",
+      "salary": 2700,
+      "id": 1,
+      "hired_at": "2025-12-11T13:07:00.905867"
+    },
+    {
+      "name": "Анатолій",
+      "surname": "Куш",
+      "age": 29,
+      "sector": "Сировинний цех",
+      "position": "Оператор доменної/плавильної установки",
+      "level": "низький",
+      "salary": 1500,
+      "id": 2,
+      "hired_at": "2025-12-11T13:11:01.067750"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Volkswagen Golf",
+      "body": "хетчбек",
+      "engines": [
+        "бензин",
+        "дизель",
+        "PHEV"
+      ],
+      "transmission": [
+        "механіка",
+        "DSG"
+      ],
+      "colors": [
+        "чорний",
+        "білий",
+        "синій"
+      ],
+      "price": 24000
+    },
+    {
+      "id": 2,
+      "name": "Volkswagen Tiguan",
+      "body": "SUV",
+      "engines": [
+        "TSI",
+        "TDI"
+      ],
+      "transmission": [
+        "механіка",
+        "DSG"
+      ],
+      "colors": [
+        "білий",
+        "сірий",
+        "червоний"
+      ],
+      "price": 32000
+    },
+    {
+      "id": 3,
+      "name": "Volkswagen Taigo",
+      "body": "купе-кросовер",
+      "engines": [
+        "1.0 TSI",
+        "1.5 TSI"
+      ],
+      "transmission": [
+        "механіка",
+        "DSG"
+      ],
+      "colors": [
+        "білий",
+        "чорний",
+        "блакитний"
+      ],
+      "price": 27000
+    },
+    {
+      "id": 4,
+      "name": "Volkswagen Passat",
+      "body": "універсал/седан",
+      "engines": [
+        "бензин",
+        "дизель",
+        "гібрид"
+      ],
+      "transmission": [
+        "DSG"
+      ],
+      "colors": [
+        "сірий",
+        "чорний",
+        "синій"
+      ],
+      "price": 35000
+    },
+    {
+      "id": 5,
+      "name": "Volkswagen Touareg",
+      "body": "SUV",
+      "engines": [
+        "V6 бензин",
+        "V6 дизель"
+      ],
+      "transmission": [
+        "автомат"
+      ],
+      "colors": [
+        "білий",
+        "темно-синій",
+        "сірий"
+      ],
+      "price": 60000
+    },
+    {
+      "name": "Volksvagen Polo",
+      "body": "хетчбек",
+      "engines": [
+        "1.6MPI",
+        "1.4TDI"
+      ],
+      "transmission": [
+        "механіка",
+        "автомат"
+      ],
+      "colors": [
+        "білий",
+        "жовтий",
+        "червоний"
+      ],
+      "price": 29000,
+      "id": 6
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "client_name": "Олег",
+      "items": [
+        {
+          "product_id": 2,
+          "product_name": "Volkswagen Tiguan",
+          "engine": "TDI",
+          "transmission": "DSG",
+          "color": "червоний",
+          "price": 32000
+        }
+      ],
+      "total_price": 32000,
+      "status": "pending",
+      "created_at": "2025-12-11T13:36:00.872616"
+    },
+    {
+      "id": 2,
+      "client_name": "Андрій",
+      "items": [
+        {
+          "product_id": 2,
+          "product_name": "Volkswagen Tiguan",
+          "engine": "TDI",
+          "transmission": "DSG",
+          "color": "сірий",
+          "price": 32000
+        },
+        {
+          "product_id": 4,
+          "product_name": "Volkswagen Passat",
+          "engine": "гібрид",
+          "transmission": "DSG",
+          "color": "чорний",
+          "price": 35000
+        },
+        {
+          "product_id": 5,
+          "product_name": "Volkswagen Touareg",
+          "engine": "V6 дизель",
+          "transmission": "автомат",
+          "color": "сірий",
+          "price": 60000
+        },
+        {
+          "product_id": 5,
+          "product_name": "Volkswagen Touareg",
+          "engine": "V6 дизель",
+          "transmission": "автомат",
+          "color": "білий",
+          "price": 60000
+        },
+        {
+          "product_id": 6,
+          "product_name": "Volksvagen Polo",
+          "engine": "1.4TDI",
+          "transmission": "автомат",
+          "color": "жовтий",
+          "price": 29000
+        },
+        {
+          "product_id": 3,
+          "product_name": "Volkswagen Taigo",
+          "engine": "1.5 TSI",
+          "transmission": "DSG",
+          "color": "чорний",
+          "price": 27000
+        }
+      ],
+      "total_price": 243000,
+      "status": "pending",
+      "created_at": "2025-12-11T13:40:52.035443"
+    }
+  ],
+  "order_history": [],
+  "next_product_id": 7,
+  "next_employee_id": 3,
+  "next_order_id": 3
+}
